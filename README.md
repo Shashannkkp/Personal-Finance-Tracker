@@ -29,25 +29,19 @@ The Personal Finance Tracker is a web application designed to help users manage 
 
 ### Frontend
 
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/yourusername/personal-finance-tracker.git
-   ```
-
-2. Navigate to the frontend directory:
+1. Navigate to the frontend directory:
 
    ```bash
    cd personal-finance-tracker/frontend
    ```
 
-3. Install the dependencies:
+2. Install the dependencies:
 
    ```bash
    npm install
    ```
 
-4. Start the development server:
+3. Start the development server:
 
    ```bash
    npm start
@@ -60,7 +54,7 @@ The Personal Finance Tracker is a web application designed to help users manage 
 1. Navigate to the backend directory:
 
    ```bash
-   cd personal-finance-tracker/backend
+   cd Personal-Finance-Tracker/backend
    ```
 
 2. Configure the `application.properties` file with your PostgreSQL database credentials.
@@ -80,5 +74,3 @@ The Personal Finance Tracker is a web application designed to help users manage 
 3. **Delete an Expense**: Click on the "Delete" button next to an expense to remove it.
 4. **Filter Expenses**: Use the date filters to view expenses within a specific range.
 5. **View Charts**: Analyze your expenses using the line chart and pie chart displayed on the dashboard.
-
-
